@@ -1,0 +1,2 @@
+[console_scripts]
+vuln-nist-mcp-server = vuln_nist_mcp_server:main
